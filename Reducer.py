@@ -6,7 +6,7 @@ smokers = 0
 non_smokers = 0
 cancers = 0
 non_cancers = 0
-
+print("age\ts\tns\tc\tnc\tpcp")
 def processValues(current_age, smokers, non_smokers, cancers, non_cancers):
     if(current_age == None):
         return
